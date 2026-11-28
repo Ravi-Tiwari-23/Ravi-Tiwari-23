@@ -39,8 +39,8 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-11-29 to 2026-11-28):** 150
-- **Pull-request contributions (2025-11-29 to 2026-11-28):** 4
+- **Eligible commit contributions (2025-11-30 to 2026-11-29):** 151
+- **Pull-request contributions (2025-11-30 to 2026-11-29):** 4
 
 ## Technical Arsenal
 
@@ -107,7 +107,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 **Stack:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 <br />
-**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 10 Sep 2026 · **Curated status:** Active development
+**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 28 Nov 2026 · **Curated status:** Active development
 <br />
 [Repository](https://github.com/Ravi-Tiwari-23/personal_portfolio)
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page) · Content Platform
@@ -184,7 +184,7 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
   </picture>
 </div>
 
-<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-11-28 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
+<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-11-29 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
 
 ## 🐍 My Contribution Journey
 
