@@ -39,7 +39,7 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-11-30 to 2026-11-29):** 151
+- **Eligible commit contributions (2025-11-30 to 2026-11-29):** 152
 - **Pull-request contributions (2025-11-30 to 2026-11-29):** 4
 
 ## Technical Arsenal
@@ -70,11 +70,11 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 | Language | Share of detected repository code |
 |---|---:|
-| JavaScript | 32.8% |
-| HTML | 28.3% |
-| Python | 22.0% |
-| CSS | 14.7% |
-| TypeScript | 2.1% |
+| JavaScript | 31.9% |
+| HTML | 27.5% |
+| Python | 22.1% |
+| CSS | 16.4% |
+| TypeScript | 2.0% |
 | PowerShell | 0.1% |
 
 <sub>GitHub language usage describes repository composition, not proficiency or mastery.</sub>
@@ -107,7 +107,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 **Stack:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 <br />
-**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 28 Nov 2026 · **Curated status:** Active development
+**GitHub metadata:** CSS · ★ 0 · Forks 0 · Last activity 28 Nov 2026 · **Curated status:** Active development
 <br />
 [Repository](https://github.com/Ravi-Tiwari-23/personal_portfolio)
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page) · Content Platform
