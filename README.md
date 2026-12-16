@@ -39,8 +39,8 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-17 to 2026-12-16):** 152
-- **Pull-request contributions (2025-12-17 to 2026-12-16):** 4
+- **Eligible commit contributions (2025-12-18 to 2026-12-17):** 154
+- **Pull-request contributions (2025-12-18 to 2026-12-17):** 4
 
 ## Technical Arsenal
 
@@ -70,10 +70,10 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 | Language | Share of detected repository code |
 |---|---:|
-| JavaScript | 31.9% |
-| HTML | 27.5% |
-| Python | 22.1% |
-| CSS | 16.4% |
+| JavaScript | 31.5% |
+| HTML | 26.9% |
+| Python | 22.9% |
+| CSS | 16.5% |
 | TypeScript | 2.0% |
 | PowerShell | 0.1% |
 
@@ -107,7 +107,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 **Stack:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 <br />
-**GitHub metadata:** CSS · ★ 0 · Forks 0 · Last activity 28 Nov 2026 · **Curated status:** Active development
+**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 16 Dec 2026 · **Curated status:** Active development
 <br />
 [Repository](https://github.com/Ravi-Tiwari-23/personal_portfolio)
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page) · Content Platform
@@ -184,7 +184,7 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
   </picture>
 </div>
 
-<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-16 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
+<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-17 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
 
 ## 🐍 My Contribution Journey
 
