@@ -39,7 +39,7 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-18 to 2026-12-17):** 154
+- **Eligible commit contributions (2025-12-18 to 2026-12-17):** 156
 - **Pull-request contributions (2025-12-18 to 2026-12-17):** 4
 
 ## Technical Arsenal
@@ -70,7 +70,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 | Language | Share of detected repository code |
 |---|---:|
-| JavaScript | 31.5% |
+| JavaScript | 31.7% |
 | HTML | 26.9% |
 | Python | 22.9% |
 | CSS | 16.5% |
@@ -107,7 +107,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 **Stack:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 <br />
-**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 16 Dec 2026 · **Curated status:** Active development
+**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 17 Dec 2026 · **Curated status:** Active development
 <br />
 [Repository](https://github.com/Ravi-Tiwari-23/personal_portfolio)
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page) · Content Platform
@@ -134,7 +134,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
-- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 28 Nov 2026
+- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 16 Dec 2026
 - **Merged a pull request** — [correct the navbar and enchanced the navbar](https://github.com/PriyanshuDas0015/Your-Home/pull/5) · 19 Aug 2026
 - **Merged a pull request** — [Add Frontend/dist and update gitignore file](https://github.com/PriyanshuDas0015/Your-Home/pull/4) · 19 Aug 2026
 - **Merged a pull request** — [Add frontend application](https://github.com/PriyanshuDas0015/Your-Home/pull/3) · 19 Aug 2026

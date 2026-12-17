@@ -5,9 +5,9 @@
   <style>text{font-family:'Segoe UI',Inter,Arial,sans-serif}.label{font-size:13px;fill:#64748B}.value{font-size:20px;font-weight:700;fill:#0F172A}.heading{font-size:17px;font-weight:700;fill:#2563EB}.foot{font-size:11px;fill:#64748B}</style>
   <text class="heading" x="24" y="32">Public Repository Languages</text>
   <text class="label" x="24" y="58">JavaScript</text>
-  <text class="label" x="326" y="58" text-anchor="end">31.5%</text>
+  <text class="label" x="326" y="58" text-anchor="end">31.7%</text>
   <rect x="24" y="64" width="250" height="5" rx="2.5" fill="#E2E8F0"/>
-  <rect x="24" y="64" width="78.8" height="5" rx="2.5" fill="#60A5FA"/>
+  <rect x="24" y="64" width="79.2" height="5" rx="2.5" fill="#60A5FA"/>
   <text class="label" x="24" y="81">HTML</text>
   <text class="label" x="326" y="81" text-anchor="end">26.9%</text>
   <rect x="24" y="87" width="250" height="5" rx="2.5" fill="#E2E8F0"/>
