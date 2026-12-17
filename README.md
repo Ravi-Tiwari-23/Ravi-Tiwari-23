@@ -39,8 +39,8 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-18 to 2026-12-17):** 156
-- **Pull-request contributions (2025-12-18 to 2026-12-17):** 4
+- **Eligible commit contributions (2025-12-19 to 2026-12-18):** 162
+- **Pull-request contributions (2025-12-19 to 2026-12-18):** 5
 
 ## Technical Arsenal
 
@@ -70,11 +70,11 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 | Language | Share of detected repository code |
 |---|---:|
-| JavaScript | 31.7% |
-| HTML | 26.9% |
-| Python | 22.9% |
-| CSS | 16.5% |
-| TypeScript | 2.0% |
+| JavaScript | 31.1% |
+| HTML | 28.8% |
+| Python | 25.5% |
+| CSS | 12.3% |
+| TypeScript | 2.1% |
 | PowerShell | 0.1% |
 
 <sub>GitHub language usage describes repository composition, not proficiency or mastery.</sub>
@@ -134,11 +134,11 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
+- **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
 - **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
+- **Merged a pull request** — [Add Portfolio V3 website inquiry flow](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/1) · 17 Dec 2026
 - **Merged a pull request** — [correct the navbar and enchanced the navbar](https://github.com/PriyanshuDas0015/Your-Home/pull/5) · 19 Aug 2026
 - **Merged a pull request** — [Add Frontend/dist and update gitignore file](https://github.com/PriyanshuDas0015/Your-Home/pull/4) · 19 Aug 2026
-- **Merged a pull request** — [Add frontend application](https://github.com/PriyanshuDas0015/Your-Home/pull/3) · 19 Aug 2026
-- **Merged a pull request** — [add frontend file to your home](https://github.com/PriyanshuDas0015/Your-Home/pull/2) · 19 Aug 2026
 
 <sub>GitHub's public-events API has a limited retention window. Repetitive pushes are deduplicated, and profile-automation commits are excluded.</sub>
 
@@ -184,7 +184,7 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
   </picture>
 </div>
 
-<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-17 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
+<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-18 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
 
 ## 🐍 My Contribution Journey
 
