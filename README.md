@@ -134,8 +134,8 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
-- **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
 - **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
+- **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
 - **Merged a pull request** — [Add Portfolio V3 website inquiry flow](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/1) · 17 Dec 2026
 - **Merged a pull request** — [correct the navbar and enchanced the navbar](https://github.com/PriyanshuDas0015/Your-Home/pull/5) · 19 Aug 2026
 - **Merged a pull request** — [Add Frontend/dist and update gitignore file](https://github.com/PriyanshuDas0015/Your-Home/pull/4) · 19 Aug 2026
