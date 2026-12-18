@@ -32,15 +32,15 @@ I have worked on campus printing workflows, property technology, CRM and email a
 ## GitHub Snapshot
 
 <div align="center">
-  <img alt="9 public repositories" src="https://img.shields.io/badge/Public_repositories-9-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=2563EB" />
+  <img alt="10 public repositories" src="https://img.shields.io/badge/Public_repositories-10-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=2563EB" />
   <img alt="1 stars across eligible repositories" src="https://img.shields.io/badge/Eligible_repo_stars-1-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=0891B2" />
   <img alt="3 forks across eligible repositories" src="https://img.shields.io/badge/Eligible_repo_forks-3-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=7C3AED" />
 </div>
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-19 to 2026-12-18):** 162
-- **Pull-request contributions (2025-12-19 to 2026-12-18):** 5
+- **Eligible commit contributions (2025-12-19 to 2026-12-18):** 166
+- **Pull-request contributions (2025-12-19 to 2026-12-18):** 7
 
 ## Technical Arsenal
 
@@ -72,9 +72,9 @@ I use the tools that fit the product and problem; this curated list reflects tec
 |---|---:|
 | JavaScript | 31.1% |
 | HTML | 28.8% |
-| Python | 25.5% |
-| CSS | 12.3% |
-| TypeScript | 2.1% |
+| Python | 25.2% |
+| CSS | 12.7% |
+| TypeScript | 2.0% |
 | PowerShell | 0.1% |
 
 <sub>GitHub language usage describes repository composition, not proficiency or mastery.</sub>
@@ -107,7 +107,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 **Stack:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 <br />
-**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 17 Dec 2026 · **Curated status:** Active development
+**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 18 Dec 2026 · **Curated status:** Active development
 <br />
 [Repository](https://github.com/Ravi-Tiwari-23/personal_portfolio)
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page) · Content Platform
@@ -134,11 +134,11 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
-- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
-- **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
+- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
+- **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
+- **Merged a pull request** — [Expand the V5 My stack section](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/3) · 18 Dec 2026
+- **Merged a pull request** — [Build Portfolio V5 playful developer experience](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/2) · 18 Dec 2026
 - **Merged a pull request** — [Add Portfolio V3 website inquiry flow](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/1) · 17 Dec 2026
-- **Merged a pull request** — [correct the navbar and enchanced the navbar](https://github.com/PriyanshuDas0015/Your-Home/pull/5) · 19 Aug 2026
-- **Merged a pull request** — [Add Frontend/dist and update gitignore file](https://github.com/PriyanshuDas0015/Your-Home/pull/4) · 19 Aug 2026
 
 <sub>GitHub's public-events API has a limited retention window. Repetitive pushes are deduplicated, and profile-automation commits are excluded.</sub>
 
