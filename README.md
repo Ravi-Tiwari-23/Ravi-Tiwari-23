@@ -32,15 +32,15 @@ I have worked on campus printing workflows, property technology, CRM and email a
 ## GitHub Snapshot
 
 <div align="center">
-  <img alt="10 public repositories" src="https://img.shields.io/badge/Public_repositories-10-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=2563EB" />
+  <img alt="11 public repositories" src="https://img.shields.io/badge/Public_repositories-11-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=2563EB" />
   <img alt="1 stars across eligible repositories" src="https://img.shields.io/badge/Eligible_repo_stars-1-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=0891B2" />
   <img alt="3 forks across eligible repositories" src="https://img.shields.io/badge/Eligible_repo_forks-3-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=7C3AED" />
 </div>
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-19 to 2026-12-18):** 166
-- **Pull-request contributions (2025-12-19 to 2026-12-18):** 7
+- **Eligible commit contributions (2025-12-20 to 2026-12-19):** 251
+- **Pull-request contributions (2025-12-20 to 2026-12-19):** 7
 
 ## Technical Arsenal
 
@@ -70,12 +70,12 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 | Language | Share of detected repository code |
 |---|---:|
-| JavaScript | 31.1% |
-| HTML | 28.8% |
-| Python | 25.2% |
-| CSS | 12.7% |
-| TypeScript | 2.0% |
-| PowerShell | 0.1% |
+| Python | 32.1% |
+| JavaScript | 24.4% |
+| HTML | 21.9% |
+| TypeScript | 10.9% |
+| CSS | 10.2% |
+| PowerShell | 0.4% |
 
 <sub>GitHub language usage describes repository composition, not proficiency or mastery.</sub>
 
@@ -134,10 +134,10 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
-- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [Expand the V5 My stack section](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/3) · 18 Dec 2026
 - **Merged a pull request** — [Build Portfolio V5 playful developer experience](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/2) · 18 Dec 2026
+- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
 - **Merged a pull request** — [Add Portfolio V3 website inquiry flow](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/1) · 17 Dec 2026
 
 <sub>GitHub's public-events API has a limited retention window. Repetitive pushes are deduplicated, and profile-automation commits are excluded.</sub>
@@ -184,7 +184,7 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
   </picture>
 </div>
 
-<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-18 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
+<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-19 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
 
 ## 🐍 My Contribution Journey
 
