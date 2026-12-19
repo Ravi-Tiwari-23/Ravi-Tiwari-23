@@ -39,8 +39,8 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-20 to 2026-12-19):** 251
-- **Pull-request contributions (2025-12-20 to 2026-12-19):** 7
+- **Eligible commit contributions (2025-12-21 to 2026-12-20):** 251
+- **Pull-request contributions (2025-12-21 to 2026-12-20):** 7
 
 ## Technical Arsenal
 
@@ -135,10 +135,10 @@ I use the tools that fit the product and problem; this curated list reflects tec
 ## Recently on GitHub
 
 - **Pushed commits** — [0 public commits to vikas-roadways](https://github.com/Ravi-Tiwari-23/vikas-roadways) · 18 Dec 2026
+- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [Expand the V5 My stack section](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/3) · 18 Dec 2026
 - **Merged a pull request** — [Build Portfolio V5 playful developer experience](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/2) · 18 Dec 2026
-- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
 
 <sub>GitHub's public-events API has a limited retention window. Repetitive pushes are deduplicated, and profile-automation commits are excluded.</sub>
 
@@ -184,7 +184,7 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
   </picture>
 </div>
 
-<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-19 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
+<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-20 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
 
 ## 🐍 My Contribution Journey
 
