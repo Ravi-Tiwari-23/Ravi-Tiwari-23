@@ -134,10 +134,10 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
+- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [Expand the V5 My stack section](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/3) · 18 Dec 2026
 - **Merged a pull request** — [Build Portfolio V5 playful developer experience](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/2) · 18 Dec 2026
-- **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 17 Dec 2026
 - **Merged a pull request** — [Add Portfolio V3 website inquiry flow](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/1) · 17 Dec 2026
 
 <sub>GitHub's public-events API has a limited retention window. Repetitive pushes are deduplicated, and profile-automation commits are excluded.</sub>
