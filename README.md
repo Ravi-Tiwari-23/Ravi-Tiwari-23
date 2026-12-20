@@ -39,8 +39,8 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-21 to 2026-12-20):** 251
-- **Pull-request contributions (2025-12-21 to 2026-12-20):** 7
+- **Eligible commit contributions (2025-12-22 to 2026-12-21):** 252
+- **Pull-request contributions (2025-12-22 to 2026-12-21):** 7
 
 ## Technical Arsenal
 
@@ -70,11 +70,11 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 | Language | Share of detected repository code |
 |---|---:|
-| Python | 32.1% |
-| JavaScript | 24.4% |
-| HTML | 21.9% |
+| Python | 32.0% |
+| JavaScript | 24.3% |
+| HTML | 21.8% |
 | TypeScript | 10.9% |
-| CSS | 10.2% |
+| CSS | 10.3% |
 | PowerShell | 0.4% |
 
 <sub>GitHub language usage describes repository composition, not proficiency or mastery.</sub>
@@ -184,7 +184,7 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
   </picture>
 </div>
 
-<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-20 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
+<sub>Repository and language data cover eligible public repositories. Contribution and streak values use the GitHub-visible contribution calendar for the rolling 365-day period ending 2026-12-21 in Asia/Kolkata. Eligible commit contributions follow GitHub's contribution rules; they are not an all-repository lifetime commit count.</sub>
 
 ## 🐍 My Contribution Journey
 
