@@ -39,7 +39,7 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-23 to 2026-12-22):** 252
+- **Eligible commit contributions (2025-12-23 to 2026-12-22):** 254
 - **Pull-request contributions (2025-12-23 to 2026-12-22):** 7
 
 ## Technical Arsenal
@@ -134,7 +134,7 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Recently on GitHub
 
-- **Pushed commits** — [0 public commits to vikas-roadways](https://github.com/Ravi-Tiwari-23/vikas-roadways) · 18 Dec 2026
+- **Pushed commits** — [0 public commits to move-on-india-packers-and-movers](https://github.com/Ravi-Tiwari-23/move-on-india-packers-and-movers) · 18 Dec 2026
 - **Pushed commits** — [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 18 Dec 2026
 - **Merged a pull request** — [Expand the V5 My stack section](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/3) · 18 Dec 2026
