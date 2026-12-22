@@ -5,17 +5,17 @@
   <style>text{font-family:'Segoe UI',Inter,Arial,sans-serif}.label{font-size:13px;fill:#64748B}.value{font-size:20px;font-weight:700;fill:#0F172A}.heading{font-size:17px;font-weight:700;fill:#2563EB}.foot{font-size:11px;fill:#64748B}</style>
   <text class="heading" x="24" y="32">Public Repository Languages</text>
   <text class="label" x="24" y="58">Python</text>
-  <text class="label" x="326" y="58" text-anchor="end">32.0%</text>
+  <text class="label" x="326" y="58" text-anchor="end">32.1%</text>
   <rect x="24" y="64" width="250" height="5" rx="2.5" fill="#E2E8F0"/>
-  <rect x="24" y="64" width="80.0" height="5" rx="2.5" fill="#60A5FA"/>
+  <rect x="24" y="64" width="80.2" height="5" rx="2.5" fill="#60A5FA"/>
   <text class="label" x="24" y="81">JavaScript</text>
-  <text class="label" x="326" y="81" text-anchor="end">24.3%</text>
+  <text class="label" x="326" y="81" text-anchor="end">24.2%</text>
   <rect x="24" y="87" width="250" height="5" rx="2.5" fill="#E2E8F0"/>
-  <rect x="24" y="87" width="60.8" height="5" rx="2.5" fill="#22D3EE"/>
+  <rect x="24" y="87" width="60.5" height="5" rx="2.5" fill="#22D3EE"/>
   <text class="label" x="24" y="104">HTML</text>
-  <text class="label" x="326" y="104" text-anchor="end">21.8%</text>
+  <text class="label" x="326" y="104" text-anchor="end">21.9%</text>
   <rect x="24" y="110" width="250" height="5" rx="2.5" fill="#E2E8F0"/>
-  <rect x="24" y="110" width="54.5" height="5" rx="2.5" fill="#A78BFA"/>
+  <rect x="24" y="110" width="54.8" height="5" rx="2.5" fill="#A78BFA"/>
   <text class="label" x="24" y="127">TypeScript</text>
   <text class="label" x="326" y="127" text-anchor="end">10.9%</text>
   <rect x="24" y="133" width="250" height="5" rx="2.5" fill="#E2E8F0"/>
