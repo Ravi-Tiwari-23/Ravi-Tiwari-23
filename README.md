@@ -7,8 +7,19 @@
   <br /><br />
   <a href="mailto:ravi.tiwari2303@gmail.com"><img alt="Email Ravi" src="https://img.shields.io/badge/Email-0B1220?style=flat-square&amp;logo=gmail&amp;logoColor=22D3EE" /></a>
   <a href="https://github.com/Ravi-Tiwari-23"><img alt="Ravi's GitHub profile" src="https://img.shields.io/badge/GitHub-0B1220?style=flat-square&amp;logo=github&amp;logoColor=60A5FA" /></a>
+  <a href="https://github.com/Ravi-Tiwari-23/personal_portfolio"><img alt="Ravi's portfolio source" src="https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&amp;logo=vercel&amp;logoColor=A78BFA" /></a>
   <a href="https://your-home-flame.vercel.app"><img alt="View the GenVilla real-estate application" src="https://img.shields.io/badge/Live_Project-0B1220?style=flat-square&amp;logo=vercel&amp;logoColor=A78BFA" /></a>
 </div>
+
+<p align="center">
+  <a href="#about-me">About</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#technical-arsenal">Stack</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#featured-projects--from-ideas-to-working-systems">Projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#github-engineering-activity">Activity</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#lets-build-something-useful">Contact</a>
+</p>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## About Me
 
@@ -16,20 +27,21 @@ I'm a Computer Science Engineering student at SRM University Delhi-NCR, Sonipat,
 
 I have worked on campus printing workflows, property technology, CRM and email automation, e-commerce, satellite-imagery analysis, content systems, and cloud-hosted applications. I care about building software that is useful, secure, maintainable, and clear enough for a team to keep improving.
 
-> **In short:** I build practical products with a backend-first mindset and an eye toward reliable cloud delivery.
+> **Engineering principle:** Start with the real problem, keep the architecture honest, and ship software people can depend on.
 
 ### Quick Facts
 
-- 🎓 **Education:** B.Tech in Computer Science and Engineering, SRM University Delhi-NCR, Sonipat (2023–2027)
-- 💼 **Experience:** Backend Developer Intern at GenVilla
-- ☁️ **Cloud learning:** AWS Academy Graduate — Cloud Foundations
-- 🧭 **Interests:** full-stack development, backend engineering, cloud, SaaS, and practical AI integration
-- 🤝 **Collaboration:** open to meaningful development, open-source, and startup opportunities
-- 🗣️ **Languages:** English and Hindi
+| | Profile | | Focus |
+|---|---|---|---|
+| 🎓 | **Education** · B.Tech in Computer Science and Engineering, SRM University Delhi-NCR, Sonipat (2023–2027) | 💼 | **Experience** · Backend Developer Intern at GenVilla |
+| ☁️ | **Cloud** · AWS Academy Graduate — Cloud Foundations | 🧭 | **Interests** · Backend, cloud, SaaS, practical AI |
+| 🤝 | **Collaboration** · Open-source and product opportunities | 🗣️ | **Languages** · English and Hindi |
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## GitHub Snapshot
+
+<p align="center"><em>A live, API-backed view of public engineering activity.</em></p>
 
 <div align="center">
   <img alt="11 public repositories" src="https://img.shields.io/badge/Public_repositories-11-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=2563EB" />
@@ -39,12 +51,12 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-25 to 2026-12-24):** 254
+- **Eligible commit contributions (2025-12-25 to 2026-12-24):** 255
 - **Pull-request contributions (2025-12-25 to 2026-12-24):** 7
 
 ## Technical Arsenal
 
-I use the tools that fit the product and problem; this curated list reflects technologies I have worked with or am actively developing with.
+<p align="center"><em>Tools are implementation choices. The product, constraints, and maintainability come first.</em></p>
 
 | Area | Technologies |
 |---|---|
@@ -83,42 +95,36 @@ I use the tools that fit the product and problem; this curated list reflects tec
 
 ## Featured Projects — From Ideas to Working Systems
 
-### [Bookloom](https://github.com/Ravi-Tiwari-23/Book-formatter) · Document Engineering
+<p align="center"><em>Selected work across document engineering, product systems, backend platforms, and cloud delivery.</em></p>
 
-**A local, source-faithful PDF-to-book production workspace with approval and quality gates.**
-
-**Stack:** `Python` `Streamlit` `PyMuPDF` `Tesseract OCR` `WeasyPrint` `pypdf` `pytest`
-<br />
-**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 12 Oct 2026 · **Curated status:** Active development
-<br />
-[Repository](https://github.com/Ravi-Tiwari-23/Book-formatter)
-### [GenVilla / Your Home](https://github.com/Ravi-Tiwari-23/estate_v2) · PropTech
-
-**Property exploration and financial decision support for home buyers.**
-
-**Stack:** `Next.js` `React` `JavaScript` `Tailwind CSS` `React Query` `Recharts`
-<br />
-**GitHub metadata:** JavaScript · ★ 0 · Forks 0 · Last activity 28 Aug 2026 · **Curated status:** Product development
-<br />
-[Repository](https://github.com/Ravi-Tiwari-23/estate_v2) · [Verified live demo](https://your-home-flame.vercel.app)
-### [Portfolio & Project CMS](https://github.com/Ravi-Tiwari-23/personal_portfolio) · Full-Stack Application
-
-**A production-oriented portfolio with a focused private administration layer.**
-
-**Stack:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
-<br />
-**GitHub metadata:** Python · ★ 0 · Forks 0 · Last activity 22 Dec 2026 · **Curated status:** Active development
-<br />
-[Repository](https://github.com/Ravi-Tiwari-23/personal_portfolio)
-### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page) · Content Platform
-
-**A role-aware Django publishing application for posts, categories, comments, search, and users.**
-
-**Stack:** `Django` `Python` `Bootstrap` `SQLite` `Pillow`
-<br />
-**GitHub metadata:** Python · ★ 0 · Forks 1 · Last activity 09 Nov 2026 · **Curated status:** Active development
-<br />
-[Repository](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
+> ### [Bookloom](https://github.com/Ravi-Tiwari-23/Book-formatter)
+> `Document Engineering` · **Active development**>
+> A local, source-faithful PDF-to-book production workspace with approval and quality gates.
+>
+> **Built with:** `Python` `Streamlit` `PyMuPDF` `Tesseract OCR` `WeasyPrint` `pypdf` `pytest`>
+> **Signal:** Python · ★ 0 · Forks 0 · Updated 12 Oct 2026<br />
+> [View repository →](https://github.com/Ravi-Tiwari-23/Book-formatter)
+> ### [GenVilla / Your Home](https://github.com/Ravi-Tiwari-23/estate_v2)
+> `PropTech` · **Product development**>
+> Property exploration and financial decision support for home buyers.
+>
+> **Built with:** `Next.js` `React` `JavaScript` `Tailwind CSS` `React Query` `Recharts`>
+> **Signal:** JavaScript · ★ 0 · Forks 0 · Updated 28 Aug 2026<br />
+> [View repository →](https://github.com/Ravi-Tiwari-23/estate_v2) · [Open live product ↗](https://your-home-flame.vercel.app)
+> ### [Portfolio & Project CMS](https://github.com/Ravi-Tiwari-23/personal_portfolio)
+> `Full-Stack Application` · **Active development**>
+> A production-oriented portfolio with a focused private administration layer.
+>
+> **Built with:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`>
+> **Signal:** Python · ★ 0 · Forks 0 · Updated 22 Dec 2026<br />
+> [View repository →](https://github.com/Ravi-Tiwari-23/personal_portfolio)
+> ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
+> `Content Platform` · **Active development**>
+> A role-aware Django publishing application for posts, categories, comments, search, and users.
+>
+> **Built with:** `Django` `Python` `Bootstrap` `SQLite` `Pillow`>
+> **Signal:** Python · ★ 0 · Forks 1 · Updated 09 Nov 2026<br />
+> [View repository →](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
 
 <details>
 <summary><strong>More product work</strong></summary>
@@ -131,6 +137,8 @@ I use the tools that fit the product and problem; this curated list reflects tec
 - **Printezy.shop — Custom Merchandise:** An e-commerce product covering catalog, storefront, customization, seller, cart, wishlist, order, and administrative workflows. `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Tailwind CSS` · **In development; repository not publicly listed**
 
 </details>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## Recently on GitHub
 
@@ -145,6 +153,8 @@ I use the tools that fit the product and problem; this curated list reflects tec
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## Experience & Recognition
+
+<p align="center"><em>Learning by building, collaborating, and shipping in real product environments.</em></p>
 
 ### Backend Developer Intern · GenVilla
 
@@ -167,6 +177,8 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
 - Scalable SaaS workflows, observability, and dependable delivery
 
 ## GitHub Engineering Activity
+
+<p align="center"><em>Repository-owned cards generated from authenticated GitHub data—not cached third-party estimates.</em></p>
 
 <div align="center">
   <picture>
@@ -194,6 +206,8 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
 </picture>
 <sub>Generated daily from my public GitHub contribution calendar.</sub>
 
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
 ## Developer Philosophy
 
 > Good software earns its complexity. The goal is not to use the most technologies—it is to solve a real problem clearly, reliably, and in a way the next developer can maintain.
@@ -203,11 +217,8 @@ Top 10 team at Cosmicathon, TIET Patiala, August 2026.
 I'm interested in backend, full-stack, cloud, SaaS, and early-stage product opportunities where thoughtful engineering can make a measurable difference.
 
 <p align="center">
-  <a href="mailto:ravi.tiwari2303@gmail.com"><strong>Email me</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Ravi-Tiwari-23"><strong>Explore my GitHub</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Ravi-Tiwari-23/personal_portfolio"><strong>View portfolio source</strong></a>
+  <a href="mailto:ravi.tiwari2303@gmail.com"><img alt="Start a conversation" src="https://img.shields.io/badge/START_A_CONVERSATION-2563EB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://github.com/Ravi-Tiwari-23"><img alt="Explore Ravi's GitHub" src="https://img.shields.io/badge/EXPLORE_GITHUB-0B1220?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-<p align="center"><sub>Thanks for visiting. If a project here connects with what you're building, I'd be glad to talk.</sub></p>
+<p align="center"><sub>Designed as code · Refreshed by GitHub Actions · Built with curiosity and care</sub></p>

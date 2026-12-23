@@ -1,13 +1,19 @@
 <svg width="520" height="185" viewBox="0 0 520 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Contribution streak statistics</title>
   <desc id="desc">Visible contribution total, current streak, and longest streak within the rolling reporting period.</desc>
-  <rect x="0.5" y="0.5" width="519" height="184" rx="12" fill="#0B1220" stroke="#24324A"/>
-  <style>text{font-family:'Segoe UI',Inter,Arial,sans-serif}.label{font-size:13px;fill:#94A3B8}.value{font-size:20px;font-weight:700;fill:#E2E8F0}.heading{font-size:17px;font-weight:700;fill:#60A5FA}.foot{font-size:11px;fill:#94A3B8}</style>
-  <text class="heading" x="260" y="32" text-anchor="middle">Contribution Consistency</text>
-  <text x="87" y="96" text-anchor="middle" font-size="34" font-weight="700" fill="#22D3EE">599</text>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="520" y2="0"><stop stop-color="#22D3EE"/><stop offset=".52" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#24324A" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="519" height="184" rx="16" fill="#0B1220" stroke="#24324A"/>
+  <rect x="1" y="1" width="518" height="183" rx="15" fill="url(#grid)" opacity=".42"/>
+  <path d="M16 1H504" stroke="url(#accent)" stroke-width="2"/>
+  <style>text{font-family:'Segoe UI',Inter,Arial,sans-serif}.label{font-size:12px;fill:#94A3B8;letter-spacing:.15px}.value{font-size:20px;font-weight:750;fill:#E2E8F0}.heading{font-size:17px;font-weight:750;fill:#60A5FA;letter-spacing:.2px}.foot{font-size:11px;fill:#94A3B8}</style>
+  <text class="heading" x="260" y="34" text-anchor="middle">Contribution Consistency</text>
+  <text x="87" y="96" text-anchor="middle" font-size="34" font-weight="700" fill="#22D3EE">600</text>
   <text class="label" x="87" y="122" text-anchor="middle">Visible Contributions</text>
   <path d="M173 58V132" stroke="#24324A"/>
-  <text x="260" y="96" text-anchor="middle" font-size="34" font-weight="700" fill="#A78BFA">2</text>
+  <text x="260" y="96" text-anchor="middle" font-size="34" font-weight="700" fill="#A78BFA">3</text>
   <text class="label" x="260" y="122" text-anchor="middle">Current Streak</text>
   <path d="M346 58V132" stroke="#24324A"/>
   <text x="433" y="96" text-anchor="middle" font-size="34" font-weight="700" fill="#60A5FA">10</text>
