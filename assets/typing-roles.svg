@@ -1,15 +1,9 @@
-<svg width="760" height="64" viewBox="0 0 760 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">What Ravi builds</title>
-  <desc id="desc">Full-Stack Developer, Backend Engineering, Building SaaS Products, Exploring Cloud Architecture, and Turning Ideas Into Products.</desc>
-  <defs><linearGradient id="text" x1="110" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset="0.5" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
-  <style>
-    text { font: 600 25px 'Segoe UI', Inter, Arial, sans-serif; fill: url(#text); }
-    .role { opacity: 0; animation: cycle 15s linear infinite; }
-    .r2 { animation-delay: 3s; }.r3 { animation-delay: 6s;}.r4 { animation-delay: 9s;}.r5 { animation-delay: 12s;}
-    @keyframes cycle { 0%{opacity:0} 4%{opacity:1} 17%{opacity:1} 20%{opacity:0} 100%{opacity:0} }
-    @media (prefers-reduced-motion: reduce) { .role { animation:none; opacity:0; } .r1 { opacity:1; } }
-  </style>
-  <g text-anchor="middle">
-    <text class="role r1" x="380" y="42">Full-Stack Developer</text><text class="role r2" x="380" y="42">Backend Engineering</text><text class="role r3" x="380" y="42">Building SaaS Products</text><text class="role r4" x="380" y="42">Exploring Cloud Architecture</text><text class="role r5" x="380" y="42">Turning Ideas Into Products</text>
-  </g>
+<svg width="760" height="72" viewBox="0 0 760 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ravi's engineering focus</title><desc id="desc">An animated terminal line cycling through full-stack development, backend engineering, SaaS products, cloud architecture, and product building.</desc>
+  <defs><linearGradient id="text" x1="120" y1="0" x2="660" y2="0"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+  <style>.prompt{font:600 19px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#64748B}.role{font:650 22px 'Segoe UI',Inter,Arial,sans-serif;fill:url(#text);opacity:0;animation:cycle 15s linear infinite}.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}.r5{animation-delay:12s}.cursor{fill:#22D3EE;animation:blink 1s steps(2,end) infinite}@keyframes cycle{0%{opacity:0}4%{opacity:1}17%{opacity:1}20%{opacity:0}100%{opacity:0}}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.role{animation:none;opacity:0}.r1{opacity:1}.cursor{animation:none}}</style>
+  <rect x="1" y="1" width="758" height="70" rx="16" fill="#0B1220" fill-opacity=".04" stroke="#60A5FA" stroke-opacity=".16"/>
+  <text class="prompt" x="38" y="44">~/focus ❯</text>
+  <g><text class="role r1" x="160" y="45">Full-Stack Product Engineering</text><text class="role r2" x="160" y="45">Backend Systems &amp; APIs</text><text class="role r3" x="160" y="45">SaaS Products That Solve Problems</text><text class="role r4" x="160" y="45">Cloud Architecture &amp; Delivery</text><text class="role r5" x="160" y="45">Ideas → Reliable Products</text></g>
+  <rect class="cursor" x="696" y="25" width="3" height="25" rx="1.5"/>
 </svg>

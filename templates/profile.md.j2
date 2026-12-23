@@ -7,10 +7,21 @@
   <br /><br />
   <a href="mailto:{{ profile.email }}"><img alt="Email Ravi" src="https://img.shields.io/badge/Email-0B1220?style=flat-square&amp;logo=gmail&amp;logoColor={{ theme.cyan }}" /></a>
   <a href="{{ links.github }}"><img alt="Ravi's GitHub profile" src="https://img.shields.io/badge/GitHub-0B1220?style=flat-square&amp;logo=github&amp;logoColor={{ theme.primary }}" /></a>
+  <a href="{{ links.portfolio_source }}"><img alt="Ravi's portfolio source" src="https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&amp;logo=vercel&amp;logoColor={{ theme.violet }}" /></a>
 {% if github.verified_urls.live_project %}
   <a href="{{ links.live_project }}"><img alt="View the GenVilla real-estate application" src="https://img.shields.io/badge/Live_Project-0B1220?style=flat-square&amp;logo=vercel&amp;logoColor={{ theme.violet }}" /></a>
 {% endif %}
 </div>
+
+<p align="center">
+  <a href="#about-me">About</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#technical-arsenal">Stack</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#featured-projects--from-ideas-to-working-systems">Projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#github-engineering-activity">Activity</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#lets-build-something-useful">Contact</a>
+</p>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## About Me
 
@@ -18,20 +29,21 @@
 {{ paragraph }}
 
 {% endfor %}
-> **In short:** I build practical products with a backend-first mindset and an eye toward reliable cloud delivery.
+> **Engineering principle:** Start with the real problem, keep the architecture honest, and ship software people can depend on.
 
 ### Quick Facts
 
-- 🎓 **Education:** {{ profile.education }}
-- 💼 **Experience:** {{ profile.experience }}
-- ☁️ **Cloud learning:** AWS Academy Graduate — Cloud Foundations
-- 🧭 **Interests:** full-stack development, backend engineering, cloud, SaaS, and practical AI integration
-- 🤝 **Collaboration:** open to meaningful development, open-source, and startup opportunities
-- 🗣️ **Languages:** {{ profile.languages_spoken | join(' and ') }}
+| | Profile | | Focus |
+|---|---|---|---|
+| 🎓 | **Education** · {{ profile.education }} | 💼 | **Experience** · {{ profile.experience }} |
+| ☁️ | **Cloud** · AWS Academy Graduate — Cloud Foundations | 🧭 | **Interests** · Backend, cloud, SaaS, practical AI |
+| 🤝 | **Collaboration** · Open-source and product opportunities | 🗣️ | **Languages** · {{ profile.languages_spoken | join(' and ') }} |
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## GitHub Snapshot
+
+<p align="center"><em>A live, API-backed view of public engineering activity.</em></p>
 
 <div align="center">
   <img alt="{{ github.stats.public_repositories }} public repositories" src="https://img.shields.io/badge/Public_repositories-{{ github.stats.public_repositories }}-0B1220?style=for-the-badge&amp;labelColor=0B1220&amp;color=2563EB" />
@@ -48,7 +60,7 @@
 
 ## Technical Arsenal
 
-I use the tools that fit the product and problem; this curated list reflects technologies I have worked with or am actively developing with.
+<p align="center"><em>Tools are implementation choices. The product, constraints, and maintainability come first.</em></p>
 
 | Area | Technologies |
 |---|---|
@@ -88,19 +100,19 @@ No public repository language data is currently available.
 
 ## Featured Projects — From Ideas to Working Systems
 
+<p align="center"><em>Selected work across document engineering, product systems, backend platforms, and cloud delivery.</em></p>
+
 {% if featured %}
 {% for project in featured %}
-### [{{ project.display_title | md }}]({{ project.url }}) · {{ project.category | md }}
-
-**{{ project.short_description | md }}**
-
-{% if project.tech_stack %}**Stack:** {{ project.tech_stack | map('code') | join(' ') }}{% endif %}
-
-<br />
-**GitHub metadata:** {{ project.primary_language | md }} · ★ {{ project.stars }} · Forks {{ project.forks }} · Last activity {{ project.pushed_at | date }}{% if project.status %} · **Curated status:** {{ project.status | md }}{% endif %}
-
-<br />
-[Repository]({{ project.url }}){% if project.demo_url %} · [Verified live demo]({{ project.demo_url }}){% endif %}
+> ### [{{ project.display_title | md }}]({{ project.url }})
+> `{{ project.category | md }}`{% if project.status %} · **{{ project.status | md }}**{% endif %}
+>
+> {{ project.short_description | md }}
+>
+> {% if project.tech_stack %}**Built with:** {{ project.tech_stack | map('code') | join(' ') }}{% endif %}
+>
+> **Signal:** {{ project.primary_language | md }} · ★ {{ project.stars }} · Forks {{ project.forks }} · Updated {{ project.pushed_at | date }}<br />
+> [View repository →]({{ project.url }}){% if project.demo_url %} · [Open live product ↗]({{ project.demo_url }}){% endif %}
 
 {% endfor %}
 {% else %}
@@ -118,6 +130,8 @@ No eligible public repositories are currently available. Curated product work is
 
 </details>
 
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
 ## Recently on GitHub
 
 {% if github.activities %}
@@ -133,6 +147,8 @@ No meaningful recent public activity is available from GitHub's public events wi
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
 ## Experience & Recognition
+
+<p align="center"><em>Learning by building, collaborating, and shipping in real product environments.</em></p>
 
 ### Backend Developer Intern · GenVilla
 
@@ -153,6 +169,8 @@ Contributed to practical product requirements across application and API develop
 - Scalable SaaS workflows, observability, and dependable delivery
 
 ## GitHub Engineering Activity
+
+<p align="center"><em>Repository-owned cards generated from authenticated GitHub data—not cached third-party estimates.</em></p>
 
 <div align="center">
   <picture>
@@ -184,6 +202,8 @@ Contributed to practical product requirements across application and API develop
 <sub>The contribution animation is generated automatically and will appear here after its first successful publication.</sub>
 {% endif %}
 
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
 ## Developer Philosophy
 
 > Good software earns its complexity. The goal is not to use the most technologies—it is to solve a real problem clearly, reliably, and in a way the next developer can maintain.
@@ -193,11 +213,8 @@ Contributed to practical product requirements across application and API develop
 I'm interested in backend, full-stack, cloud, SaaS, and early-stage product opportunities where thoughtful engineering can make a measurable difference.
 
 <p align="center">
-  <a href="mailto:{{ profile.email }}"><strong>Email me</strong></a>
-  &nbsp;·&nbsp;
-  <a href="{{ links.github }}"><strong>Explore my GitHub</strong></a>
-  &nbsp;·&nbsp;
-  <a href="{{ links.portfolio_source }}"><strong>View portfolio source</strong></a>
+  <a href="mailto:{{ profile.email }}"><img alt="Start a conversation" src="https://img.shields.io/badge/START_A_CONVERSATION-2563EB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="{{ links.github }}"><img alt="Explore Ravi's GitHub" src="https://img.shields.io/badge/EXPLORE_GITHUB-0B1220?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-<p align="center"><sub>Thanks for visiting. If a project here connects with what you're building, I'd be glad to talk.</sub></p>
+<p align="center"><sub>Designed as code · Refreshed by GitHub Actions · Built with curiosity and care</sub></p>

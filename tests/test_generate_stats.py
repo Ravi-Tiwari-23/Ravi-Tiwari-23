@@ -59,6 +59,8 @@ def test_all_generated_cards_are_valid_svg_and_show_intended_period():
     }
     for content in cards.values():
         assert ET.fromstring(content).tag.endswith("svg")
+        assert 'pattern id="grid"' in content
+        assert 'linearGradient id="accent"' in content
     assert "2026-01-01 to 2026-01-05" in cards["github-stats.svg"]
     assert "rolling 5 days" in cards["streak-stats.svg"]
 

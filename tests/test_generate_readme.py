@@ -135,6 +135,18 @@ def test_profile_supports_light_and_dark_theme_sources():
     assert "streak-stats.demolab.com" not in rendered
 
 
+def test_profile_renders_premium_navigation_and_project_showcase():
+    rendered = render_profile(
+        ROOT / "templates/profile.md.j2",
+        config(),
+        data([repository("Book-formatter", 1414693563)]),
+    )
+    assert '<a href="#technical-arsenal">Stack</a>' in rendered
+    assert "**Engineering principle:**" in rendered
+    assert "> ### [Bookloom]" in rendered
+    assert "START_A_CONVERSATION" in rendered
+
+
 def test_generated_profile_passes_validation():
     rendered = render_profile(
         ROOT / "templates/profile.md.j2",

@@ -70,8 +70,14 @@ def _base_svg(width: int, height: int, theme: dict[str, str], title: str, descri
     return f"""<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">{html.escape(title)}</title>
   <desc id="desc">{html.escape(description)}</desc>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="{theme['background']}" stroke="{theme['border']}"/>
-  <style>text{{font-family:'Segoe UI',Inter,Arial,sans-serif}}.label{{font-size:13px;fill:{theme['muted']}}}.value{{font-size:20px;font-weight:700;fill:{theme['text']}}}.heading{{font-size:17px;font-weight:700;fill:{theme['title']}}}.foot{{font-size:11px;fill:{theme['muted']}}}</style>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="{width}" y2="0"><stop stop-color="{theme['cyan']}"/><stop offset=".52" stop-color="{theme['title']}"/><stop offset="1" stop-color="{theme['violet']}"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="{theme['border']}" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="16" fill="{theme['background']}" stroke="{theme['border']}"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="15" fill="url(#grid)" opacity=".42"/>
+  <path d="M16 1H{width - 16}" stroke="url(#accent)" stroke-width="2"/>
+  <style>text{{font-family:'Segoe UI',Inter,Arial,sans-serif}}.label{{font-size:12px;fill:{theme['muted']};letter-spacing:.15px}}.value{{font-size:20px;font-weight:750;fill:{theme['text']}}}.heading{{font-size:17px;font-weight:750;fill:{theme['title']};letter-spacing:.2px}}.foot{{font-size:11px;fill:{theme['muted']}}}</style>
 {body}
 </svg>
 """
@@ -87,7 +93,7 @@ def render_activity_card(data: dict[str, Any], variant: str) -> str:
         ("Pull-request contributions", stats["public_pull_request_contributions"]),
         ("Stars / forks on eligible public repos", f"{stats['total_stars']} / {stats['total_forks']}"),
     ]
-    body = ['  <text class="heading" x="24" y="32">GitHub Activity</text>']
+    body = ['  <text class="heading" x="24" y="34">GitHub Activity</text>', f'  <circle cx="464" cy="28" r="5" fill="{theme["cyan"]}" opacity=".9"/>']
     for index, (label, value) in enumerate(rows):
         y = 64 + index * 28
         body.append(f'  <text class="label" x="24" y="{y}">{html.escape(str(label))}</text>')
@@ -107,7 +113,7 @@ def render_activity_card(data: dict[str, Any], variant: str) -> str:
 def render_language_card(data: dict[str, Any], variant: str) -> str:
     theme = THEMES[variant]
     languages = data.get("languages", [])[:6]
-    body = ['  <text class="heading" x="24" y="32">Public Repository Languages</text>']
+    body = ['  <text class="heading" x="24" y="34">Public Repository Languages</text>', f'  <circle cx="324" cy="28" r="5" fill="{theme["violet"]}" opacity=".9"/>']
     if not languages:
         body.append('  <text class="label" x="24" y="78">No language data available</text>')
     for index, language in enumerate(languages):
@@ -145,7 +151,7 @@ def render_streak_card(data: dict[str, Any], variant: str) -> str:
         ("Current Streak", current, theme["violet"]),
         ("Longest Streak", longest, theme["title"]),
     ]
-    body = ['  <text class="heading" x="260" y="32" text-anchor="middle">Contribution Consistency</text>']
+    body = ['  <text class="heading" x="260" y="34" text-anchor="middle">Contribution Consistency</text>']
     for index, (label, value, color) in enumerate(columns):
         x = 87 + index * 173
         body.append(f'  <text x="{x}" y="96" text-anchor="middle" font-size="34" font-weight="700" fill="{color}">{value}</text>')
