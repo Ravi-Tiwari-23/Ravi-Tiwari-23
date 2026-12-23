@@ -51,7 +51,7 @@ I have worked on campus printing workflows, property technology, CRM and email a
 
 <sub>Repository, star, and fork totals come from the public GitHub API. Star and fork totals exclude the profile repository, archived repositories, and forks.</sub>
 
-- **Eligible commit contributions (2025-12-25 to 2026-12-24):** 255
+- **Eligible commit contributions (2025-12-25 to 2026-12-24):** 256
 - **Pull-request contributions (2025-12-25 to 2026-12-24):** 7
 
 ## Technical Arsenal
@@ -98,33 +98,45 @@ I have worked on campus printing workflows, property technology, CRM and email a
 <p align="center"><em>Selected work across document engineering, product systems, backend platforms, and cloud delivery.</em></p>
 
 > ### [Bookloom](https://github.com/Ravi-Tiwari-23/Book-formatter)
-> `Document Engineering` · **Active development**>
+> `Document Engineering` · **Active development**
+>
 > A local, source-faithful PDF-to-book production workspace with approval and quality gates.
 >
-> **Built with:** `Python` `Streamlit` `PyMuPDF` `Tesseract OCR` `WeasyPrint` `pypdf` `pytest`>
+> **Built with:** `Python` `Streamlit` `PyMuPDF` `Tesseract OCR` `WeasyPrint` `pypdf` `pytest`
+>
 > **Signal:** Python · ★ 0 · Forks 0 · Updated 12 Oct 2026<br />
 > [View repository →](https://github.com/Ravi-Tiwari-23/Book-formatter)
+
 > ### [GenVilla / Your Home](https://github.com/Ravi-Tiwari-23/estate_v2)
-> `PropTech` · **Product development**>
+> `PropTech` · **Product development**
+>
 > Property exploration and financial decision support for home buyers.
 >
-> **Built with:** `Next.js` `React` `JavaScript` `Tailwind CSS` `React Query` `Recharts`>
+> **Built with:** `Next.js` `React` `JavaScript` `Tailwind CSS` `React Query` `Recharts`
+>
 > **Signal:** JavaScript · ★ 0 · Forks 0 · Updated 28 Aug 2026<br />
 > [View repository →](https://github.com/Ravi-Tiwari-23/estate_v2) · [Open live product ↗](https://your-home-flame.vercel.app)
+
 > ### [Portfolio & Project CMS](https://github.com/Ravi-Tiwari-23/personal_portfolio)
-> `Full-Stack Application` · **Active development**>
+> `Full-Stack Application` · **Active development**
+>
 > A production-oriented portfolio with a focused private administration layer.
 >
-> **Built with:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`>
+> **Built with:** `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
+>
 > **Signal:** Python · ★ 0 · Forks 0 · Updated 22 Dec 2026<br />
 > [View repository →](https://github.com/Ravi-Tiwari-23/personal_portfolio)
+
 > ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
-> `Content Platform` · **Active development**>
+> `Content Platform` · **Active development**
+>
 > A role-aware Django publishing application for posts, categories, comments, search, and users.
 >
-> **Built with:** `Django` `Python` `Bootstrap` `SQLite` `Pillow`>
+> **Built with:** `Django` `Python` `Bootstrap` `SQLite` `Pillow`
+>
 > **Signal:** Python · ★ 0 · Forks 1 · Updated 09 Nov 2026<br />
 > [View repository →](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
+
 
 <details>
 <summary><strong>More product work</strong></summary>
