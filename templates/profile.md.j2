@@ -105,14 +105,14 @@ No public repository language data is currently available.
 {% if featured %}
 {% for project in featured %}
 > ### [{{ project.display_title | md }}]({{ project.url }})
-> `{{ project.category | md }}`{% if project.status %} · **{{ project.status | md }}**{% endif %}
+> `{{ project.category | md }}`{{ ' · **' ~ project.status ~ '**' if project.status else '' }}
 >
 > {{ project.short_description | md }}
 >
-> {% if project.tech_stack %}**Built with:** {{ project.tech_stack | map('code') | join(' ') }}{% endif %}
+> **Built with:** {{ project.tech_stack | map('code') | join(' ') }}
 >
 > **Signal:** {{ project.primary_language | md }} · ★ {{ project.stars }} · Forks {{ project.forks }} · Updated {{ project.pushed_at | date }}<br />
-> [View repository →]({{ project.url }}){% if project.demo_url %} · [Open live product ↗]({{ project.demo_url }}){% endif %}
+> [View repository →]({{ project.url }}){{ ' · [Open live product ↗](' ~ project.demo_url ~ ')' if project.demo_url else '' }}
 
 {% endfor %}
 {% else %}
