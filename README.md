@@ -73,7 +73,7 @@ A role-aware Django publishing application for posts, categories, comments, sear
   <img width="100%" src="https://raw.githubusercontent.com/Ravi-Tiwari-23/Ravi-Tiwari-23/output/github-snake.svg?v=1" alt="Animated snake moving through Ravi's GitHub contribution grid" />
 </picture>
 
-<sub>Contribution cards cover the rolling 365 days through 2026-12-25 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
+<sub>Contribution cards cover the rolling 365 days through 2026-12-26 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
 
 <details>
 <summary>Recent public activity</summary>
