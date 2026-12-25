@@ -49,7 +49,7 @@ ${frames.join("\n")}
 ${words.join("\n")}`;
 
 const source = new URL("../assets/profile-banner.svg", import.meta.url);
-const output = new URL("../assets/typing-roles.svg", import.meta.url);
+const output = new URL("../assets/isometric-profile-banner.svg", import.meta.url);
 const staticSvg = readFileSync(source, "utf8").replaceAll("\r\n", "\n");
 const slot = /    <!-- ROLE_MOTION_START -->[\s\S]*?    <!-- ROLE_MOTION_END -->/;
 if (!slot.test(staticSvg)) throw new Error("Missing banner animation markers");
