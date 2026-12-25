@@ -116,7 +116,7 @@ def test_unchanged_generation_does_not_rewrite_file(tmp_path):
 def test_missing_graphics_are_not_referenced():
     rendered = render_profile(ROOT / "templates/profile.md.j2", config(), data())
     assert "output/github-snake" not in rendered
-    assert "## 🐍 My Contribution Journey" in rendered
+    assert "## GitHub Activity" in rendered
 
 
 def test_available_graphics_render_light_and_dark_sources():
@@ -135,16 +135,15 @@ def test_profile_supports_light_and_dark_theme_sources():
     assert "streak-stats.demolab.com" not in rendered
 
 
-def test_profile_renders_premium_navigation_and_project_showcase():
+def test_profile_renders_project_first_layout_and_motion_fallback():
     rendered = render_profile(
         ROOT / "templates/profile.md.j2",
         config(),
         data([repository("Book-formatter", 1414693563)]),
     )
-    assert '<a href="#technical-arsenal">Stack</a>' in rendered
-    assert "**Engineering principle:**" in rendered
-    assert "> ### [Bookloom]" in rendered
-    assert "START_A_CONVERSATION" in rendered
+    assert 'media="(prefers-reduced-motion: reduce)"' in rendered
+    assert "### [Bookloom]" in rendered
+    assert rendered.index("## Featured Projects") < rendered.index("## About Me")
 
 
 def test_generated_profile_passes_validation():

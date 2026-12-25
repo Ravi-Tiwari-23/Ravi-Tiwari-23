@@ -1,0 +1,10 @@
+{
+  "name": "ravi-profile-art",
+  "private": true,
+  "scripts": {
+    "build:banner": "node scripts/build-banner.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.15.0"
+  }
+}

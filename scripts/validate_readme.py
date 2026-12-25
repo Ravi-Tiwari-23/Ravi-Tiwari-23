@@ -9,14 +9,8 @@ from urllib.parse import urlparse
 
 REQUIRED_HEADINGS = (
     "## About Me",
-    "## GitHub Snapshot",
-    "## Technical Arsenal",
     "## Featured Projects",
-    "## Recently on GitHub",
-    "## Experience & Recognition",
-    "## GitHub Engineering Activity",
-    "## 🐍 My Contribution Journey",
-    "## Developer Philosophy",
+    "## GitHub Activity",
 )
 
 
@@ -30,7 +24,7 @@ def validate_content(content: str, repository_root: Path) -> list[str]:
         if heading not in content:
             errors.append(f"Missing required heading: {heading}")
 
-    for reference in re.findall(r'(?:src|href)="(\./[^"#?]+)"', content):
+    for reference in re.findall(r'(?:src|srcset|href)="(\./[^"#?]+)"', content):
         target = repository_root / reference[2:]
         if not target.is_file():
             errors.append(f"Missing local asset: {reference}")
