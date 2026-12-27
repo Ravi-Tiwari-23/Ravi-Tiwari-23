@@ -141,9 +141,9 @@ def test_profile_renders_project_first_layout_and_motion_fallback():
         config(),
         data([repository("Book-formatter", 1414693563)]),
     )
-    assert 'src="./assets/isometric-profile-banner.svg"' in rendered
+    assert 'src="./assets/orbit-profile-banner.svg"' in rendered
     assert "prefers-reduced-motion: no-preference" in (
-        ROOT / "assets/isometric-profile-banner.svg"
+        ROOT / "assets/orbit-profile-banner.svg"
     ).read_text(encoding="utf-8")
     assert "### [Bookloom]" in rendered
     assert rendered.index("## Featured Projects") < rendered.index("## About Me")

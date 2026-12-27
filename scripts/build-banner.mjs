@@ -34,10 +34,10 @@ gsap.ticker.sleep();
 
 const words = phrases.map((phrase, index) => {
   const delay = (loopDuration - index * secondsPerPhrase) % loopDuration;
-  return `    <text class="role${index === 0 ? " first" : ""}" style="animation-delay: -${delay}s" x="65" y="348">${phrase}</text>`;
+  return `    <text class="role${index === 0 ? " first" : ""}" style="animation-delay: -${delay}s" x="65" y="278">${phrase}</text>`;
 });
 const motion = `    <style>
-      .role { fill: #a6ffee; font: 600 35px system-ui, "Segoe UI", sans-serif; opacity: 0; transform-origin: 65px 348px; }
+      .role { fill: #ecc19d; font: 500 27px system-ui, "Segoe UI", sans-serif; opacity: 0; transform-origin: 65px 278px; }
       .first { opacity: 1; }
       @media (prefers-reduced-motion: no-preference) {
         .role { animation: role-motion ${loopDuration}s linear infinite; }
@@ -48,8 +48,8 @@ ${frames.join("\n")}
     </style>
 ${words.join("\n")}`;
 
-const source = new URL("../assets/profile-banner.svg", import.meta.url);
-const output = new URL("../assets/isometric-profile-banner.svg", import.meta.url);
+const source = new URL("../assets/orbit-hero-source.svg", import.meta.url);
+const output = new URL("../assets/orbit-profile-banner.svg", import.meta.url);
 const staticSvg = readFileSync(source, "utf8").replaceAll("\r\n", "\n");
 const slot = /    <!-- ROLE_MOTION_START -->[\s\S]*?    <!-- ROLE_MOTION_END -->/;
 if (!slot.test(staticSvg)) throw new Error("Missing banner animation markers");

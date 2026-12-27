@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="365" viewBox="0 0 1120 365" role="img" aria-labelledby="title desc">
+  <title id="title">Ravi Kumar Tiwari</title>
+  <desc id="desc">A bronze orbital sculpture around a luminous sphere beside Ravi’s name.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1120" height="365" rx="22"/></clipPath>
+    <radialGradient id="room" cx="77%" cy="43%" r="66%">
+      <stop stop-color="#61402f"/><stop offset=".56" stop-color="#2d211f"/><stop offset="1" stop-color="#171418"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="31%" cy="24%" r="78%">
+      <stop stop-color="#fff4d8"/><stop offset=".28" stop-color="#ddb884"/><stop offset=".64" stop-color="#915e47"/><stop offset=".9" stop-color="#3f2730"/><stop offset="1" stop-color="#72534c"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="10%" y1="5%" x2="92%" y2="90%">
+      <stop stop-color="#754734"/><stop offset=".24" stop-color="#f9d6a1"/><stop offset=".37" stop-color="#a26749"/><stop offset=".58" stop-color="#55322c"/><stop offset=".82" stop-color="#e6ac73"/><stop offset="1" stop-color="#8c543c"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="100%" y2="100%">
+      <stop stop-color="#fff2cd"/><stop offset=".5" stop-color="#ba805b"/><stop offset="1" stop-color="#4d2f2a"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#e7a96f" stop-opacity=".22"/><stop offset="1" stop-color="#e7a96f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="365" fill="url(#room)"/>
+    <circle cx="845" cy="177" r="220" fill="url(#halo)"/>
+    <g fill="none" stroke="#e5b68d" stroke-opacity=".16">
+      <circle cx="845" cy="178" r="153"/><circle cx="845" cy="178" r="162"/>
+      <path d="M663 178h364M845 12v332" stroke-dasharray="2 8"/>
+    </g>
+    <g transform="translate(845 178) rotate(-27)" fill="none">
+      <ellipse rx="150" ry="59" cy="5" stroke="#392023" stroke-width="21"/>
+      <ellipse rx="150" ry="59" stroke="url(#metal)" stroke-width="17"/>
+      <ellipse rx="150" ry="59" cy="-5" stroke="url(#rim)" stroke-width="2"/>
+    </g>
+    <g transform="translate(845 178) rotate(62)" fill="none">
+      <ellipse rx="128" ry="47" cy="4" stroke="#392023" stroke-width="13"/>
+      <ellipse rx="128" ry="47" stroke="url(#metal)" stroke-width="10"/>
+      <ellipse rx="128" ry="47" cy="-3" stroke="url(#rim)" stroke-width="1.5"/>
+    </g>
+    <circle cx="845" cy="178" r="76" fill="url(#sphere)" stroke="#f7c78a" stroke-opacity=".38"/>
+    <g transform="translate(845 178) rotate(62)" fill="none">
+      <path d="M128 0A128 47 0 0 1-128 0" stroke="#392023" stroke-width="13" transform="translate(0 4)"/>
+      <path d="M128 0A128 47 0 0 1-128 0" stroke="url(#metal)" stroke-width="10"/>
+      <path d="M128 0A128 47 0 0 1-128 0" stroke="url(#rim)" stroke-width="1.5" transform="translate(0 -3)"/>
+    </g>
+    <g transform="translate(845 178) rotate(-27)" fill="none">
+      <path d="M150 0A150 59 0 0 1-150 0" stroke="#392023" stroke-width="21" transform="translate(0 5)"/>
+      <path d="M150 0A150 59 0 0 1-150 0" stroke="url(#metal)" stroke-width="17"/>
+      <path d="M150 0A150 59 0 0 1-150 0" stroke="url(#rim)" stroke-width="2" transform="translate(0 -5)"/>
+    </g>
+    <circle cx="976" cy="96" r="13" fill="url(#sphere)"/>
+    <circle cx="717" cy="250" r="8" fill="url(#sphere)"/>
+    <path d="M65 74h54" stroke="#c98d69" stroke-width="2"/>
+    <text x="62" y="146" fill="#fff3e3" font-family="Georgia, serif" font-size="72" letter-spacing="-2">Ravi Kumar</text>
+    <text x="62" y="221" fill="#fff3e3" font-family="Georgia, serif" font-size="72" letter-spacing="-2">Tiwari</text>
+    <style>
+      .role { fill: #ecc19d; font: 500 27px system-ui, "Segoe UI", sans-serif; opacity: 0; transform-origin: 65px 278px; }
+      .first { opacity: 1; }
+      @media (prefers-reduced-motion: no-preference) {
+        .role { animation: role-motion 14s linear infinite; }
+      }
+      @keyframes role-motion {
+      0% { opacity: 0; transform: translateY(20px) skewX(-9deg) scale(0.94); filter: blur(6px); }
+      0.298% { opacity: 0.258; transform: translateY(14.845px) skewX(-6.68deg) scale(0.955); filter: blur(4.454px); }
+      0.595% { opacity: 0.459; transform: translateY(10.813px) skewX(-4.866deg) scale(0.968); filter: blur(3.244px); }
+      0.893% { opacity: 0.615; transform: translateY(7.708px) skewX(-3.469deg) scale(0.977); filter: blur(2.312px); }
+      1.19% { opacity: 0.732; transform: translateY(5.362px) skewX(-2.413deg) scale(0.984); filter: blur(1.609px); }
+      1.488% { opacity: 0.819; transform: translateY(3.625px) skewX(-1.631deg) scale(0.989); filter: blur(1.087px); }
+      1.786% { opacity: 0.881; transform: translateY(2.371px) skewX(-1.067deg) scale(0.993); filter: blur(0.711px); }
+      2.083% { opacity: 0.925; transform: translateY(1.49px) skewX(-0.671deg) scale(0.996); filter: blur(0.447px); }
+      2.381% { opacity: 0.955; transform: translateY(0.893px) skewX(-0.402deg) scale(0.997); filter: blur(0.268px); }
+      2.679% { opacity: 0.975; transform: translateY(0.505px) skewX(-0.227deg) scale(0.998); filter: blur(0.152px); }
+      2.976% { opacity: 0.987; transform: translateY(0.265px) skewX(-0.119deg) scale(0.999); filter: blur(0.08px); }
+      3.274% { opacity: 0.994; transform: translateY(0.127px) skewX(-0.057deg) scale(1); filter: blur(0.038px); }
+      3.571% { opacity: 0.997; transform: translateY(0.053px) skewX(-0.024deg) scale(1); filter: blur(0.016px); }
+      3.869% { opacity: 0.999; transform: translateY(0.019px) skewX(-0.008deg) scale(1); filter: blur(0.006px); }
+      4.167% { opacity: 1; transform: translateY(0.005px) skewX(-0.002deg) scale(1); filter: blur(0.001px); }
+      4.464% { opacity: 1; transform: translateY(0.001px) skewX(0deg) scale(1); filter: blur(0px); }
+      4.762% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      5.06% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      5.357% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      5.655% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      5.952% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      6.25% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      6.548% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      6.845% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      7.143% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      7.44% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      7.738% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      8.036% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      8.333% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      8.631% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      8.929% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      9.226% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      9.524% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      9.821% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      10.119% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      10.417% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      10.714% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      11.012% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      11.31% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      11.607% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      11.905% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      12.202% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      12.5% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      12.798% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      13.095% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      13.393% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      13.69% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      13.988% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      14.286% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      14.583% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      14.881% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      15.179% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      15.476% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      15.774% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      16.071% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      16.369% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      16.667% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      16.964% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      17.262% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      17.56% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      17.857% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      18.155% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      18.452% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      18.75% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      19.048% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      19.345% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      19.643% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      19.94% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      20.238% { opacity: 1; transform: translateY(0px) skewX(0deg) scale(1); filter: blur(0px); }
+      20.536% { opacity: 1; transform: translateY(-0.002px) skewX(0.001deg) scale(1); filter: blur(0.001px); }
+      20.833% { opacity: 0.999; transform: translateY(-0.014px) skewX(0.006deg) scale(1); filter: blur(0.006px); }
+      21.131% { opacity: 0.996; transform: translateY(-0.06px) skewX(0.024deg) scale(1); filter: blur(0.024px); }
+      21.429% { opacity: 0.989; transform: translateY(-0.172px) skewX(0.069deg) scale(1); filter: blur(0.069px); }
+      21.726% { opacity: 0.974; transform: translateY(-0.396px) skewX(0.158deg) scale(1.001); filter: blur(0.158px); }
+      22.024% { opacity: 0.947; transform: translateY(-0.788px) skewX(0.315deg) scale(1.002); filter: blur(0.315px); }
+      22.321% { opacity: 0.905; transform: translateY(-1.419px) skewX(0.567deg) scale(1.003); filter: blur(0.567px); }
+      22.619% { opacity: 0.842; transform: translateY(-2.367px) skewX(0.947deg) scale(1.005); filter: blur(0.947px); }
+      22.917% { opacity: 0.751; transform: translateY(-3.728px) skewX(1.491deg) scale(1.007); filter: blur(1.491px); }
+      23.214% { opacity: 0.626; transform: translateY(-5.604px) skewX(2.242deg) scale(1.011); filter: blur(2.242px); }
+      23.512% { opacity: 0.459; transform: translateY(-8.113px) skewX(3.245deg) scale(1.016); filter: blur(3.245px); }
+      23.81% { opacity: 0.241; transform: translateY(-11.383px) skewX(4.553deg) scale(1.023); filter: blur(4.553px); }
+      24.107% { opacity: 0; transform: translateY(-15px) skewX(6deg) scale(1.03); filter: blur(6px); }
+      24.405% { opacity: 0; transform: translateY(-15px) skewX(6deg) scale(1.03); filter: blur(6px); }
+      24.702% { opacity: 0; transform: translateY(-15px) skewX(6deg) scale(1.03); filter: blur(6px); }
+      25% { opacity: 0; transform: translateY(-15px) skewX(6deg) scale(1.03); filter: blur(6px); }
+      100% { opacity: 0; }
+      }
+    </style>
+    <text class="role first" style="animation-delay: -0s" x="65" y="278">Full-stack development</text>
+    <text class="role" style="animation-delay: -10.5s" x="65" y="278">Backend systems</text>
+    <text class="role" style="animation-delay: -7s" x="65" y="278">Cloud delivery</text>
+    <text class="role" style="animation-delay: -3.5s" x="65" y="278">Product engineering</text>
+    <rect x=".5" y=".5" width="1119" height="364" rx="22" fill="none" stroke="#c98d69" stroke-opacity=".4"/>
+  </g>
+</svg>
