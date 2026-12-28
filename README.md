@@ -32,7 +32,7 @@ A production-oriented portfolio with a focused private administration layer.
 
 `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 
-<sub>Full-Stack Application · Active development · Updated 27 Dec 2026</sub>
+<sub>Full-Stack Application · Active development · Updated 28 Dec 2026</sub>
 
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
 
@@ -73,16 +73,16 @@ A role-aware Django publishing application for posts, categories, comments, sear
   <img width="100%" src="https://raw.githubusercontent.com/Ravi-Tiwari-23/Ravi-Tiwari-23/output/github-snake.svg?v=1" alt="Animated snake moving through Ravi's GitHub contribution grid" />
 </picture>
 
-<sub>Contribution cards cover the rolling 365 days through 2026-12-28 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
+<sub>Contribution cards cover the rolling 365 days through 2026-12-29 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
 
 <details>
 <summary>Recent public activity</summary>
 
-- **Merged a pull request** · [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 27 Dec 2026
+- **Opened a pull request** · [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 28 Dec 2026
+- **Opened a pull request** · [Refine portfolio UI, responsive layout, and accessibility](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/5) · 28 Dec 2026
 - **Merged a pull request** · [Cinematic portfolio redesign, mobile performance, and résumé](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/4) · 27 Dec 2026
 - **Pushed commits** · [0 public commits to ops-queue](https://github.com/Ravi-Tiwari-23/ops-queue) · 26 Dec 2026
 - **Pushed commits** · [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 26 Dec 2026
-- **Pushed commits** · [0 public commits to move-on-india-packers-and-movers](https://github.com/Ravi-Tiwari-23/move-on-india-packers-and-movers) · 22 Dec 2026
 
 </details>
 
