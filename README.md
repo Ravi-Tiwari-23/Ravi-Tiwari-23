@@ -32,7 +32,7 @@ A production-oriented portfolio with a focused private administration layer.
 
 `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 
-<sub>Full-Stack Application · Active development · Updated 29 Dec 2026</sub>
+<sub>Full-Stack Application · Active development · Updated 30 Dec 2026</sub>
 
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
 
@@ -73,7 +73,7 @@ A role-aware Django publishing application for posts, categories, comments, sear
   <img width="100%" src="https://raw.githubusercontent.com/Ravi-Tiwari-23/Ravi-Tiwari-23/output/github-snake.svg?v=1" alt="Animated snake moving through Ravi's GitHub contribution grid" />
 </picture>
 
-<sub>Contribution cards cover the rolling 365 days through 2026-12-30 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
+<sub>Contribution cards cover the rolling 365 days through 2026-12-31 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
 
 <details>
 <summary>Recent public activity</summary>
