@@ -73,16 +73,16 @@ A role-aware Django publishing application for posts, categories, comments, sear
   <img width="100%" src="https://raw.githubusercontent.com/Ravi-Tiwari-23/Ravi-Tiwari-23/output/github-snake.svg?v=1" alt="Animated snake moving through Ravi's GitHub contribution grid" />
 </picture>
 
-<sub>Contribution cards cover the rolling 365 days through 2027-01-01 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
+<sub>Contribution cards cover the rolling 365 days through 2027-01-02 (Asia/Kolkata). [Counting methodology](./docs/statistics.md)</sub>
 
 <details>
 <summary>Recent public activity</summary>
 
-- **Opened a pull request** · [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 31 Dec 2026
-- **Opened a pull request** · [Improve mobile homepage performance and redesign My Stack with interactive 3D layers](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/8) · 31 Dec 2026
+- **Opened a pull request** · [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 01 Jan 2027
+- **Pushed commits** · [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 01 Jan 2027
+- **Opened a pull request** · [Redesign the shared footer with a scroll-driven envelope](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/9) · 01 Jan 2027
+- **Merged a pull request** · [Improve mobile homepage performance and redesign My Stack with interactive 3D layers](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/8) · 31 Dec 2026
 - **Merged a pull request** · [Polish portfolio controls, refresh the logo and redesign the mobile hero](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/7) · 31 Dec 2026
-- **Pushed commits** · [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 30 Dec 2026
-- **Merged a pull request** · [BUILD IN MOTION — redesign the portfolio and improve mobile rendering](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/6) · 29 Dec 2026
 
 </details>
 
