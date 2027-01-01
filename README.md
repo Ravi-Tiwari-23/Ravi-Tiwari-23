@@ -32,7 +32,7 @@ A production-oriented portfolio with a focused private administration layer.
 
 `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 
-<sub>Full-Stack Application · Active development · Updated 31 Dec 2026</sub>
+<sub>Full-Stack Application · Active development · Updated 01 Jan 2027</sub>
 
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
 
