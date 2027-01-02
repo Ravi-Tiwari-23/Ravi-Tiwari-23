@@ -32,7 +32,7 @@ A production-oriented portfolio with a focused private administration layer.
 
 `Flask` `SQLAlchemy` `PostgreSQL` `Cloudinary` `Gunicorn` `Docker` `pytest`
 
-<sub>Full-Stack Application · Active development · Updated 01 Jan 2027</sub>
+<sub>Full-Stack Application · Active development · Updated 02 Jan 2027</sub>
 
 ### [Zara It](https://github.com/Ravi-Tiwari-23/ZaraTech-blog_page)
 
@@ -78,8 +78,8 @@ A role-aware Django publishing application for posts, categories, comments, sear
 <details>
 <summary>Recent public activity</summary>
 
-- **Opened a pull request** · [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 01 Jan 2027
-- **Opened a pull request** · [Redesign the shared footer with a scroll-driven envelope](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/9) · 01 Jan 2027
+- **Merged a pull request** · [personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 02 Jan 2027
+- **Merged a pull request** · [Redesign the shared footer with a scroll-driven envelope](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/9) · 01 Jan 2027
 - **Pushed commits** · [0 public commits to personal\_portfolio](https://github.com/Ravi-Tiwari-23/personal_portfolio) · 31 Dec 2026
 - **Merged a pull request** · [Improve mobile homepage performance and redesign My Stack with interactive 3D layers](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/8) · 31 Dec 2026
 - **Merged a pull request** · [Polish portfolio controls, refresh the logo and redesign the mobile hero](https://github.com/Ravi-Tiwari-23/personal_portfolio/pull/7) · 31 Dec 2026
